@@ -11,7 +11,7 @@
 <br/><br/>
 
 <!-- Social Badges -->
-<a href="mailto:ranasaad9515931@gmail.com">
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=ranasaad9515931@gmail.com">
   <img src="https://img.shields.io/badge/EMAIL-DROP_A_LINE-111827?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/saad-abdullah-bb6297418">
@@ -55,4 +55,4 @@
 </table>
 ```[cite: 2, 4]
 
-*(Note: Agar `Enterprise File Vault` ki repository ka koi aur naam ho to uska exact link upar wale code mein daal dena. Baaki sab ready hai!)*
+Bas **`RanaSaad951/README.md`** ko pencil icon (`✏️`) se edit karein, purana saara code select karke delete karein, yeh paste karein aur **Commit changes...** kar dein.
